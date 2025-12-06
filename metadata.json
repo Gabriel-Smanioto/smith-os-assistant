@@ -1,0 +1,7 @@
+{
+  "name": "Smith OS Assistant",
+  "description": "A futuristic, spatial-computing styled virtual assistant interface designed for local LLM interaction via ngrok, optimized for legacy mobile devices.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
